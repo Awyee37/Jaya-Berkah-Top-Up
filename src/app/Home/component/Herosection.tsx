@@ -44,7 +44,7 @@ export default function Herosection({ newsCarouselSlot }: HerosectionProps) {
                     >
                         <span>TOP UP</span>
                         <span className=" text-indigo-700 md:whitespace-nowrap">MURAH x TERPERCAYA</span>
-                        <span>STARSHOP SOLUSINYA</span>
+                        <span>JAYA BERKAH SOLUSINYA</span>
                     </motion.h1>
 
                     <motion.p
